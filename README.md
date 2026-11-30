@@ -4,7 +4,7 @@ Buy, hold and retire carbon credits as easily as stocks. Vayu is a simple broker
 
 **BUILD 2036 · Frontier 02: Climate & Clean Energy** · Team Vayu · Dikshant Shekhawat (UICET, Panjab University)
 
-**Live prototype:** https://dikshant1-cmd.github.io/vayu-carbon-exchange/
+**Live prototype:** https://dikshant1-cmd.github.io/vayu-carbon-exchange/ · **Demo video:** https://youtu.be/-dk7vH3XdUY
 
 ![Vayu home screen](screenshots/vayu_dashboard.png)
 
